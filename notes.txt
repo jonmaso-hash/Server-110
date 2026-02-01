@@ -1,0 +1,15 @@
+---- Create venv ----
+WIN py/python -m venv venv
+mac06 python3 -m venv venv
+
+---- Active venv ----
+WIN venv\Scripts\activate
+mac05 source venv/bin/Activate
+
+---- Install Flask ----
+pip install Flask 
+
+
+---- Run App ----
+WIN py/python server.py
+mac05 python3 server.py
